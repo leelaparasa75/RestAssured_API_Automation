@@ -1,0 +1,41 @@
+{
+  "type": "object",
+  "required": ["bookingid", "booking"],
+  "properties": {
+    "bookingid": {
+      "type": "integer"
+    },
+    "booking": {
+      "type": "object",
+      "required": ["firstname", "lastname", "bookingdates"],
+      "properties": {
+        "firstname": {
+          "type": "string"
+        },
+        "lastname": {
+          "type": "string"
+        },
+        "totalprice": {
+          "type": "integer"
+        },
+        "depositpaid": {
+          "type": "boolean"
+        },
+        "additionalneeds": {
+          "type": "string"
+        },
+        "bookingdates": {
+          "type": "object",
+          "properties": {
+            "checkin": {
+              "type": "string"
+            },
+            "checkout": {
+              "type": "string"
+            }
+          }
+        }
+      }
+    }
+  }
+}
